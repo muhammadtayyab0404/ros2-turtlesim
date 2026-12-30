@@ -41,7 +41,7 @@ Developed a coordinate-based control system that identifies the turtle's positio
 ### Circular Motion
 <img width="800" height="500" alt="Screenshot from 2026-12-28 04-23-11" src="https://github.com/user-attachments/assets/6b8a0f35-f9c8-46d5-ba28-c37ded19abc8" />
 <br>
-<br>
+
 <br>
 <img width="800" height="500" alt="Screenshot from 2026-12-29 04-44-28" src="https://github.com/user-attachments/assets/7476153e-a396-4598-8f4e-504612a055ac" />
 
