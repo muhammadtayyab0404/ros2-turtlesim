@@ -5,12 +5,6 @@
   <strong>Exploring Robot Control, Communication & Simulation with ROS 2 and Python</strong>
 </p>
 
-<p align="center">
-  ![ROS 2](https://img.shields.io/badge/ROS_2-Humble-blue?logo=ros)
-  ![Python](https://img.shields.io/badge/Python-3.x-yellow?logo=python)
-  ![Ubuntu](https://img.shields.io/badge/Ubuntu-Linux-orange?logo=ubuntu)
-  ![Robotics](https://img.shields.io/badge/Domain-Robotics-green)
-</p>
 
 ## 📌 Overview
 
@@ -45,27 +39,21 @@ Developed a coordinate-based control system that identifies the turtle's positio
 ## 📸 Project Demonstrations
 
 ### Circular Motion
-![Circular Motion](screenshots/draw-circle.png)
+<img width="400" height="500" alt="Screenshot from 2026-12-28 04-23-11" src="https://github.com/user-attachments/assets/6b8a0f35-f9c8-46d5-ba28-c37ded19abc8" />
 
-<img width="1912" height="1046" alt="image" src="https://github.com/user-attachments/assets/e84fea19-fc42-4f33-8375-fd3469eacd59" />
 
-<img width="1833" height="633" alt="Screenshot from 2026-12-29 04-44-28" src="https://github.com/user-attachments/assets/7476153e-a396-4598-8f4e-504612a055ac" />
+<img width="400" height="500" alt="Screenshot from 2026-12-29 04-44-28" src="https://github.com/user-attachments/assets/7476153e-a396-4598-8f4e-504612a055ac" />
+<img width="500" height="500" alt="Screenshot from 2026-12-29 04-42-05" src="https://github.com/user-attachments/assets/8264803e-dadc-4734-85c3-72eb523fef10" />
 
-<img width="1114" height="943" alt="Screenshot from 2026-12-29 04-42-05" src="https://github.com/user-attachments/assets/8264803e-dadc-4734-85c3-72eb523fef10" />
 
-<img width="957" height="1016" alt="Screenshot from 2026-12-28 04-23-11" src="https://github.com/user-attachments/assets/6b8a0f35-f9c8-46d5-ba28-c37ded19abc8" />
 
 ### Pose Monitoring
-![Pose Subscriber](screenshots/pose-subscriber.png)
-
-### Robot Movement Controller
-![Turtle Controller](screenshots/turtle-controller.png)
-
-### Service-Based Pen Control
-![Pen Color Control](screenshots/pen-color.png)
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/25afcbec-8ddd-4e2f-8d45-cee5ffb501ff" />
 
 ### Four-Quadrant Color Control
-![Four Quadrant Controller](screenshots/four-quadrants.png)
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/e84fea19-fc42-4f33-8375-fd3469eacd59" />
+
 
 ## 🛠️ Technical Stack
 
